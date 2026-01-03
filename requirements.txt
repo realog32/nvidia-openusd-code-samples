@@ -1,0 +1,4 @@
+# List runtime dependencies here. The `pxr`/USD Python bindings are required
+# but installation varies by platform — consult OpenUSD/Pixar USD docs.
+usd-core
+-e ./helpers
